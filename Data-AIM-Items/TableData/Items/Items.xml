@@ -1190,7 +1190,7 @@
 		<ubWeight>14</ubWeight>
 		<ItemSize>576</ItemSize>
 		<usPrice>1700</usPrice>
-		<ubCoolness>6</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-2</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_ROF>12</BR_ROF>
@@ -4045,7 +4045,7 @@
 		<ItemSize>869</ItemSize>
 		<ItemSizeBonus>2</ItemSizeBonus>
 		<usPrice>750</usPrice>
-		<ubCoolness>4</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
 		<usOverheatingCooldownFactor>100</usOverheatingCooldownFactor>
@@ -4090,7 +4090,7 @@
 		<ItemSize>882</ItemSize>
 		<ItemSizeBonus>1</ItemSizeBonus>
 		<usPrice>2000</usPrice>
-		<ubCoolness>7</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -4149,7 +4149,7 @@
 		<ubPerPocket>2</ubPerPocket>
 		<ItemSize>850</ItemSize>
 		<usPrice>100</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>5</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -4814,7 +4814,7 @@
 		<ubPerPocket>4</ubPerPocket>
 		<ItemSize>856</ItemSize>
 		<usPrice>650</usPrice>
-		<ubCoolness>3</ubCoolness>
+		<ubCoolness>0</ubCoolness>
 		<bRepairEase>-1</bRepairEase>
 		<BR_NewInventory>0</BR_NewInventory>
 		<BR_UsedInventory>0</BR_UsedInventory>
@@ -7067,7 +7067,7 @@
 		<uiIndex>356</uiIndex>
 		<szItemName>Make-up Kit</szItemName>
 		<szLongItemName>Make-up Kit</szLongItemName>
-		<szItemDesc>This kit contains coloring products intended to alter the user’s appearance. With a set of civilian clothes this might be useful.</szItemDesc>
+		<szItemDesc>This kit contains coloring products intended to alter the user's appearance. With a set of civilian clothes this might be useful.</szItemDesc>
 		<szBRName>Make-up Kit</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>8192</usItemClass>
@@ -27196,9 +27196,9 @@
 		<uiIndex>1178</uiIndex>
 		<szItemName>Scope 6x</szItemName>
 		<szLongItemName>A. - Scope, ACOG TA648</szLongItemName>
-		<szItemDesc>The military’s need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG 6x48.</szItemDesc>
+		<szItemDesc>The military's need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG 6x48.</szItemDesc>
 		<szBRName>A. - Scope, ACOG TA648</szBRName>
-		<szBRDesc>The military’s need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG 6x48.</szBRDesc>
+		<szBRDesc>The military's need for a magnified, self-luminous tactical sight that enhances target identification and increases hit probability on extended-range shots has given rise to the new Trijicon ACOG 6x48.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>32</nasAttachmentClass>
@@ -29869,7 +29869,7 @@
 		<szLongItemName>A. - Scope, SUIT</szLongItemName>
 		<szItemDesc>A designated marksman scope that will fit a variety of older NATO guns.</szItemDesc>
 		<szBRName>A. - Scope, SUIT</szBRName>
-		<szBRDesc>The SUIT sight is a 4× telescopic sight with tritium-powered illumination, utilised at dusk or dawn. The full name is the L2A2 Sight Unit Infantry Trilux. The sight is not designed as a sniper sight, but was issued to designated marksmen.</szBRDesc>
+		<szBRDesc>The SUIT sight is a 4x telescopic sight with tritium-powered illumination, utilised at dusk or dawn. The full name is the L2A2 Sight Unit Infantry Trilux. The sight is not designed as a sniper sight, but was issued to designated marksmen.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<AttachmentClass>16</AttachmentClass>
 		<nasAttachmentClass>32</nasAttachmentClass>
@@ -36962,9 +36962,9 @@
 		<uiIndex>1701</uiIndex>
 		<szItemName>Box MRE</szItemName>
 		<szLongItemName>Food Box - MRE</szLongItemName>
-		<szItemDesc>The Meal, Ready-to-Eat – commonly known as the MRE – is a self-contained, individual field ration in lightweight packaging bought by the US military for its service members for use in field conditions where organized food facilities are not available.This box contains 10 rations.</szItemDesc>
+		<szItemDesc>The Meal, Ready-to-Eat - commonly known as the MRE - is a self-contained, individual field ration in lightweight packaging bought by the US military for its service members for use in field conditions where organized food facilities are not available.This box contains 10 rations.</szItemDesc>
 		<szBRName>Food Box - MRE</szBRName>
-		<szBRDesc>The Meal, Ready-to-Eat – commonly known as the MRE – is a self-contained, individual field ration in lightweight packaging bought by the US military for its service members for use in field conditions where organized food facilities are not available.This box contains 10 rations.</szBRDesc>
+		<szBRDesc>The Meal, Ready-to-Eat - commonly known as the MRE - is a self-contained, individual field ration in lightweight packaging bought by the US military for its service members for use in field conditions where organized food facilities are not available.This box contains 10 rations.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<ubGraphicType>1</ubGraphicType>
 		<ubGraphicNum>1469</ubGraphicNum>
@@ -48107,9 +48107,9 @@ It can force you to evacuate your neighborhood, workplace or school or can even 
 		<uiIndex>2326</uiIndex>
 		<szItemName>40mm Signal Smoke</szItemName>
 		<szLongItemName>40mm Grenade Signal Smoke</szLongItemName>
-		<szItemDesc>Most numerous of the 40×46mm grenades, smoke rounds can be launched further than normal smoke hand grenades can be thrown, and come in numerous colors. These grenades are used for both signaling and obscuration.</szItemDesc>
+		<szItemDesc>Most numerous of the 40x46mm grenades, smoke rounds can be launched further than normal smoke hand grenades can be thrown, and come in numerous colors. These grenades are used for both signaling and obscuration.</szItemDesc>
 		<szBRName>40mm Grenade Signal Smoke</szBRName>
-		<szBRDesc>Most numerous of the 40×46mm grenades, smoke rounds can be launched further than normal smoke hand grenades can be thrown, and come in numerous colors. These grenades are used for both signaling and obscuration.</szBRDesc>
+		<szBRDesc>Most numerous of the 40x46mm grenades, smoke rounds can be launched further than normal smoke hand grenades can be thrown, and come in numerous colors. These grenades are used for both signaling and obscuration.</szBRDesc>
 		<usItemClass>256</usItemClass>
 		<AttachmentClass>1024</AttachmentClass>
 		<nasAttachmentClass>1024</nasAttachmentClass>
@@ -81276,9 +81276,9 @@ the globe.</szItemDesc>
 		<uiIndex>4046</uiIndex>
 		<szItemName>Bulldog</szItemName>
 		<szLongItemName>Charter Arms Bulldog</szLongItemName>
-		<szItemDesc>A .44 snubnose.</szItemDesc>
+		<szItemDesc>A .44 snub nose revolver.</szItemDesc>
 		<szBRName>Charter Arms Bulldog</szBRName>
-		<szBRDesc>By the mid-1980s, more than half a million units of the Bulldog had been produced and nearly 37,000 were being manufactured every year, making it one of the mot popular .44 snubnose revolvers.</szBRDesc>
+		<szBRDesc>By the mid-1980s, more than half a million units of the Bulldog had been produced and nearly 37,000 were being manufactured every year, making it one of the most popular .44 snub nose revolvers.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4046</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -81960,9 +81960,9 @@ the globe.</szItemDesc>
 		<uiIndex>4066</uiIndex>
 		<szItemName>LHC</szItemName>
 		<szLongItemName>Ladies Home Companion</szLongItemName>
-		<szItemDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly imprectical and terrible to reload, it also packs a lot of overpenetration.</szItemDesc>
+		<szItemDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly impractical and terrible to reload, but it also packs a lot of overpenetration.</szItemDesc>
 		<szBRName>Ladies Home Companion</szBRName>
-		<szBRDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly imprectical and terrible to reload, it also packs a lot of overpenetration.</szBRDesc>
+		<szBRDesc>Possibly one of the worst handguns ever made, the Ladies Home Companion is not only highly impractical and terrible to reload, but it also packs a lot of overpenetration.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4066</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -84053,7 +84053,7 @@ the globe.</szItemDesc>
 		<szLongItemName>B&amp;T VP9</szLongItemName>
 		<szItemDesc>Clearly based on the Welrod, the VP9 is a very quiet, albeit slow gun.</szItemDesc>
 		<szBRName>B&amp;T VP9</szBRName>
-		<szBRDesc>B&amp;T has recognized the need for law enforcement, veterinary services and hunters to have a very quiet pistol for putting down injured animals and wounded game. In many cases, such animals cannot be approached safely, with instances of them panicing, attacking and even killing humans.</szBRDesc>
+		<szBRDesc>B&amp;T has recognized the need for law enforcement, veterinary services and hunters to have a very quiet pistol for putting down injured animals and wounded game.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4137</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -86254,10 +86254,10 @@ the globe.</szItemDesc>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4194</uiIndex>
-		<szItemName>Tangfolio Force</szItemName>
-		<szLongItemName>Tangfolio Force</szLongItemName>
+		<szItemName>Tanfoglio Force</szItemName>
+		<szLongItemName>Tanfoglio Force</szLongItemName>
 		<szItemDesc>The Tanfoglio Force, also known as Force 99 is a modified clone of the Czech CZ-75/CZ-85 semi-automatic pistol in 10mm Auto.</szItemDesc>
-		<szBRName>Tangfolio Force</szBRName>
+		<szBRName>Tanfoglio Force</szBRName>
 		<szBRDesc>The Tanfoglio Force, also known as Force 99 is a modified clone of the Czech CZ-75/CZ-85 semi-automatic pistol in 10mm Auto.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4194</ubClassIndex>
@@ -86604,7 +86604,7 @@ the globe.</szItemDesc>
 		<szLongItemName>S&amp;W M645</szLongItemName>
 		<szItemDesc>This Smith &amp; Wesson handgun is chambered for .45 ACP.</szItemDesc>
 		<szBRName>S&amp;W M645</szBRName>
-		<szBRDesc>The Smith &amp; Wesson Model 645 became quite popular thanks to it's use in Miami Vice. A true competitor to the old and trusted M1911.</szBRDesc>
+		<szBRDesc>The Smith &amp; Wesson Model 645 became quite popular thanks to its use in Miami Vice. A true competitor to the old and trusted M1911.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4205</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -86717,7 +86717,7 @@ the globe.</szItemDesc>
 		<szLongItemName>AMT Hardballer</szLongItemName>
 		<szItemDesc>The Hardballer Longslide is a clone of the trusted M1911, but with a long 7 inch barrel.</szItemDesc>
 		<szBRName>AMT Hardballer</szBRName>
-		<szBRDesc>The Hardballer Longslide is a clone of the trusted M1911, but with a long 7 inch barrel.It's no Phased plasma rifle in the 40-watt range, but the Terminator still liked it.</szBRDesc>
+		<szBRDesc>The Hardballer Longslide is a clone of the trusted M1911, but with a long 7-inch barrel. It's no Phased plasma rifle in the 40-watt range, but the Terminator still liked it.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4210</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -88742,9 +88742,9 @@ the globe.</szItemDesc>
 		<uiIndex>4296</uiIndex>
 		<szItemName>FA Convert</szItemName>
 		<szLongItemName>Franklin Armory Convert</szLongItemName>
-		<szItemDesc>The “Convert” is 12 gauge conversion designed for the Beretta Model 92/96.  The 12 gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szItemDesc>
+		<szItemDesc>The "Convert" is 12-gauge conversion designed for the Beretta Model 92/96.  The 12-gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szItemDesc>
 		<szBRName>Franklin Armory Convert</szBRName>
-		<szBRDesc>The “Convert” is 12 gauge conversion designed for the Taurus and Beretta Model 92/96.  The 12 gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szBRDesc>
+		<szBRDesc>The "Convert" is 12-gauge conversion designed for the Taurus and Beretta Model 92/96. The 12-gauge slide replaces the reciprocating slide on the host pistol. A tilt up barrel facilitates loading of the firearm.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4296</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -89276,6 +89276,7 @@ the globe.</szItemDesc>
 			<PercentCap>-5</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4309</uiIndex>
@@ -89383,6 +89384,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4311</uiIndex>
@@ -89668,6 +89670,7 @@ the globe.</szItemDesc>
 			<PercentCap>-5</PercentCap>
 			<PercentCounterForceAccuracy>-3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4317</uiIndex>
@@ -89770,6 +89773,7 @@ the globe.</szItemDesc>
 			<PercentCap>-4</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4319</uiIndex>
@@ -90017,6 +90021,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4324</uiIndex>
@@ -90224,9 +90229,9 @@ the globe.</szItemDesc>
 		<uiIndex>4328</uiIndex>
 		<szItemName>ST CPW 9</szItemName>
 		<szLongItemName>ST CPW 9</szLongItemName>
-		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9×19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7×28mm or 4.6×30mm.</szItemDesc>
+		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9x19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7x28mm or 4.6x30mm.</szItemDesc>
 		<szBRName>ST CPW 9</szBRName>
-		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9×19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7×28mm or 4.6×30mm.</szBRDesc>
+		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9x19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4328</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -90270,7 +90275,7 @@ the globe.</szItemDesc>
 		<uiIndex>4329</uiIndex>
 		<szItemName>ST CPW 9</szItemName>
 		<szLongItemName>ST CPW 9 - collapsed</szLongItemName>
-		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9×19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7×28mm or 4.6×30mm.</szItemDesc>
+		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 9x19mm Parabellum but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 5.7x28mm or 4.6x30mm.</szItemDesc>
 		<szBRName>ST CPW 9 - collapsed</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -90323,6 +90328,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>9</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4330</uiIndex>
@@ -90520,6 +90526,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4343</uiIndex>
@@ -90619,6 +90626,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4345</uiIndex>
@@ -90721,6 +90729,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4347</uiIndex>
@@ -91025,6 +91034,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>-6</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4353</uiIndex>
@@ -91127,6 +91137,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCap>-5</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4355</uiIndex>
@@ -91229,6 +91240,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4357</uiIndex>
@@ -91365,13 +91377,14 @@ the globe.</szItemDesc>
 			<PercentCap>-6</PercentCap>
 			<PercentCounterForceAccuracy>-2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4363</uiIndex>
 		<szItemName>KRISS</szItemName>
 		<szLongItemName>KRISS Super V</szLongItemName>
 		<szItemDesc>The KRISS Super V is a new generation PDW with a very high rate of fire. Due to a new recoil system it is very easy to control during burst fire.</szItemDesc>
-		<szBRName>KRISSSuper V</szBRName>
+		<szBRName>KRISS Super V</szBRName>
 		<szBRDesc>The KRISS Super V is a new generation PDW with a very high rate of fire and due to a new recoil system very easy to control during burst fire. The KRISS makes good use of the old .45 ACP caliber.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4363</ubClassIndex>
@@ -91469,6 +91482,7 @@ the globe.</szItemDesc>
 			<PercentCap>-1</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4365</uiIndex>
@@ -91492,9 +91506,9 @@ the globe.</szItemDesc>
 		<uiIndex>4367</uiIndex>
 		<szItemName>ST CPW 57</szItemName>
 		<szLongItemName>ST CPW 57</szLongItemName>
-		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6×30mm.</szItemDesc>
+		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6x30mm.</szItemDesc>
 		<szBRName>ST CPW 57</szBRName>
-		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6×30mm.</szBRDesc>
+		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4367</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -91538,7 +91552,7 @@ the globe.</szItemDesc>
 		<uiIndex>4368</uiIndex>
 		<szItemName>ST CPW 57</szItemName>
 		<szLongItemName>ST CPW 57 - collapsed</szLongItemName>
-		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6×30mm.</szItemDesc>
+		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 5.7x28mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 4.6x30mm.</szItemDesc>
 		<szBRName>ST CPW 57 - collapsed</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -91591,6 +91605,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>9</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4369</uiIndex>
@@ -91730,14 +91745,15 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4375</uiIndex>
 		<szItemName>ST CPW 46</szItemName>
 		<szLongItemName>ST CPW 46</szLongItemName>
-		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7×28mm.</szItemDesc>
+		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7x28mm.</szItemDesc>
 		<szBRName>ST CPW 46</szBRName>
-		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7×28mm.</szBRDesc>
+		<szBRDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4375</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -91781,7 +91797,7 @@ the globe.</szItemDesc>
 		<uiIndex>4376</uiIndex>
 		<szItemName>ST CPW 46</szItemName>
 		<szLongItemName>ST CPW 46 - collapsed</szLongItemName>
-		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7×28mm.</szItemDesc>
+		<szItemDesc>The CPW is a multi-caliber submachine gun developed by ST Kinetics of Singapore as a PDW-class firearm. This prototype is chambered in 4.6x30mm but the manufacturer assures that the weapon's modular design allows for a simple caliber conversion to either 9x19mm or 5.7x28mm.</szItemDesc>
 		<szBRName>ST CPW 46 - collapsed</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -91831,6 +91847,7 @@ the globe.</szItemDesc>
 			<FlatAim>-1</FlatAim>
 			<PercentCounterForceAccuracy>9</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4377</uiIndex>
@@ -91872,9 +91889,9 @@ the globe.</szItemDesc>
 		<uiIndex>4381</uiIndex>
 		<szItemName>Type 82</szItemName>
 		<szLongItemName>Type 82</szLongItemName>
-		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People’s Republic of China as the Type 82.</szItemDesc>
+		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People's Republic of China as the Type 82.</szItemDesc>
 		<szBRName>Type 82</szBRName>
-		<szBRDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People’s Republic of China as the Type 82.</szBRDesc>
+		<szBRDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People's Republic of China as the Type 82.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4381</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -91920,7 +91937,7 @@ the globe.</szItemDesc>
 		<uiIndex>4382</uiIndex>
 		<szItemName>Type 82</szItemName>
 		<szLongItemName>Type 82 - collapsed</szLongItemName>
-		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People’s Republic of China as the Type 82.</szItemDesc>
+		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People's Republic of China as the Type 82.</szItemDesc>
 		<szBRName>Type 82 - collapsed</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -92007,7 +92024,7 @@ the globe.</szItemDesc>
 		<uiIndex>4386</uiIndex>
 		<szItemName>Type 82 7.63</szItemName>
 		<szLongItemName>Type 82 7.63</szLongItemName>
-		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People’s Republic of China as the Type 82. Apparently it also fires 7.63 mauser rounds.</szItemDesc>
+		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People's Republic of China as the Type 82. Apparently it also fires 7.63 mauser rounds.</szItemDesc>
 		<szBRName>Type 82 7.63</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -92057,7 +92074,7 @@ the globe.</szItemDesc>
 		<uiIndex>4387</uiIndex>
 		<szItemName>Type 82 7.63</szItemName>
 		<szLongItemName>Type 82 - collapsed 7.63</szLongItemName>
-		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People’s Republic of China as the Type 82. Apparently it also fires 7.63 mauser rounds.</szItemDesc>
+		<szItemDesc>A slightly modified, unlicensed version of the PM-63 RAK produced by the People's Republic of China as the Type 82. Apparently it also fires 7.63 mauser rounds.</szItemDesc>
 		<szBRName>Type 82 - collapsed 7.63</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -92247,6 +92264,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4393</uiIndex>
@@ -92328,9 +92346,9 @@ the globe.</szItemDesc>
 		<uiIndex>4397</uiIndex>
 		<szItemName>OTs 23 Drotik</szItemName>
 		<szLongItemName>OTs 23 Drotik</szLongItemName>
-		<szItemDesc>The OTs 23 Drotik is a compact Machinepistol with a 3 round burst firing mode.</szItemDesc>
+		<szItemDesc>The OTs 23 Drotik is a compact machine pistol with a 3 round burst firing mode.</szItemDesc>
 		<szBRName>OTs 23 Drotik</szBRName>
-		<szBRDesc>The OTs 23 Drotik is a compact Machinepistol with a 3 round burst firing mode.</szBRDesc>
+		<szBRDesc>The OTs 23 Drotik is a compact machine pistol with a 3 round burst firing mode.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4397</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -92428,9 +92446,9 @@ the globe.</szItemDesc>
 		<uiIndex>4400</uiIndex>
 		<szItemName>CMMG 7.3</szItemName>
 		<szLongItemName>CMMG 7.3</szLongItemName>
-		<szItemDesc>You will forget the Desert Eagle and any "highpower" revolvers when you have shot with this one.</szItemDesc>
+		<szItemDesc>You will forget the Desert Eagle and any "high-power" revolvers when you have shot with this one.</szItemDesc>
 		<szBRName>CMMG 7.3</szBRName>
-		<szBRDesc>New CMMG 7.3"Pistol w/Four Rail. Features a chrome lined 1/7" twist, 5.56mm barrel. Other features include feed cut ramp, padded pistol buffer assy, sling adapter, and T marked receiver. Lifetime warranty.</szBRDesc>
+		<szBRDesc>New CMMG 7.3"Pistol w/Four Rail. Features a chrome lined 1/7" twist, 5.56mm barrel. Other features include feed cut ramp, padded pistol buffer assist, sling adapter and T marked receiver. Lifetime warranty.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4400</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -92567,6 +92585,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4403</uiIndex>
@@ -92669,6 +92688,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4405</uiIndex>
@@ -92910,6 +92930,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4410</uiIndex>
@@ -93009,6 +93030,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4412</uiIndex>
@@ -93112,6 +93134,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4414</uiIndex>
@@ -93300,6 +93323,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>1</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4418</uiIndex>
@@ -93403,6 +93427,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4420</uiIndex>
@@ -93504,6 +93529,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4422</uiIndex>
@@ -93592,6 +93618,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>4</PercentMaxCounterForce>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4424</uiIndex>
@@ -93785,6 +93812,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4428</uiIndex>
@@ -93888,6 +93916,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4430</uiIndex>
@@ -93991,6 +94020,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4432</uiIndex>
@@ -94093,6 +94123,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4434</uiIndex>
@@ -94192,6 +94223,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4436</uiIndex>
@@ -94294,6 +94326,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4438</uiIndex>
@@ -94395,6 +94428,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4440</uiIndex>
@@ -94599,6 +94633,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4444</uiIndex>
@@ -94704,6 +94739,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4446</uiIndex>
@@ -94906,6 +94942,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4450</uiIndex>
@@ -95005,6 +95042,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4452</uiIndex>
@@ -95199,6 +95237,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4456</uiIndex>
@@ -95295,6 +95334,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4458</uiIndex>
@@ -95541,9 +95581,9 @@ the globe.</szItemDesc>
 		<uiIndex>4463</uiIndex>
 		<szItemName>SIG MPX 9</szItemName>
 		<szLongItemName>SIG MPX 9</szLongItemName>
-		<szItemDesc>The SIG Sauer MPX is a gas-operated submachine gun primarily chambered in 9×19mm. It is the first submachine gun to feature a fully closed and rotating bolt and piston system making it more reliable as comparable products.</szItemDesc>
+		<szItemDesc>The SIG Sauer MPX is a gas-operated submachine gun primarily chambered in 9x19mm. It is the first submachine gun to feature a fully closed and rotating bolt and piston system making it more reliable as comparable products.</szItemDesc>
 		<szBRName>SIG MPX 9</szBRName>
-		<szBRDesc>The SIG Sauer MPX is a gas-operated submachine gun primarily chambered in 9×19mm. It is the first submachine gun to feature a fully closed and rotating bolt and piston system making it more reliable as comparable products.</szBRDesc>
+		<szBRDesc>The SIG Sauer MPX is a gas-operated submachine gun primarily chambered in 9x19mm. It is the first submachine gun to feature a fully closed and rotating bolt and piston system making it more reliable as comparable products.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4463</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -95589,7 +95629,7 @@ the globe.</szItemDesc>
 		<uiIndex>4464</uiIndex>
 		<szItemName>SIG MPX 9</szItemName>
 		<szLongItemName>SIG MPX 9 - folded</szLongItemName>
-		<szItemDesc>The SIG Sauer MPX is a gas-operated submachine gun primarily chambered in 9×19mm. It is the first submachine gun to feature a fully closed and rotating bolt and piston system making it more reliable as comparable products.</szItemDesc>
+		<szItemDesc>The SIG Sauer MPX is a gas-operated submachine gun primarily chambered in 9x19mm. It is the first submachine gun to feature a fully closed and rotating bolt and piston system making it more reliable as comparable products.</szItemDesc>
 		<szBRName>SIG MPX 9 - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -95643,9 +95683,9 @@ the globe.</szItemDesc>
 		<uiIndex>4465</uiIndex>
 		<szItemName>SIG MPXS 9</szItemName>
 		<szLongItemName>SIG MPXS 9</szLongItemName>
-		<szItemDesc>The SIG Sauer MPXS is a shortbarreled gas-operated submachine gun chambered in 9×19mm.</szItemDesc>
+		<szItemDesc>The SIG Sauer MPXS is a shortbarreled gas-operated submachine gun chambered in 9x19mm.</szItemDesc>
 		<szBRName>SIG MPXS 9</szBRName>
-		<szBRDesc>The SIG Sauer MPXS is a shortbarreled gas-operated submachine gun chambered in 9×19mm.</szBRDesc>
+		<szBRDesc>The SIG Sauer MPXS is a shortbarreled gas-operated submachine gun chambered in 9x19mm.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4465</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -95691,7 +95731,7 @@ the globe.</szItemDesc>
 		<uiIndex>4466</uiIndex>
 		<szItemName>SIG MPXS 9</szItemName>
 		<szLongItemName>SIG MPXS 9 - folded</szLongItemName>
-		<szItemDesc>The SIG Sauer MPXS is a shortbarreled gas-operated submachine gun chambered in 9×19mm.</szItemDesc>
+		<szItemDesc>The SIG Sauer MPXS is a shortbarreled gas-operated submachine gun chambered in 9x19mm.</szItemDesc>
 		<szBRName>SIG MPXS 9 - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -95742,9 +95782,9 @@ the globe.</szItemDesc>
 		<uiIndex>4467</uiIndex>
 		<szItemName>Kommando</szItemName>
 		<szLongItemName>Kommando LDP</szLongItemName>
-		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with it’s Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
+		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with its Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
 		<szBRName>Kommando LDP</szBRName>
-		<szBRDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with it’s Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szBRDesc>
+		<szBRDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with its Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4467</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -95790,7 +95830,7 @@ the globe.</szItemDesc>
 		<uiIndex>4468</uiIndex>
 		<szItemName>Kommando</szItemName>
 		<szLongItemName>Kommando LDP - folded</szLongItemName>
-		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with it’s Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
+		<szItemDesc>The Kommando was a semiauto SMG-type carbine designed by Alex du Plessis in Salisbury Rhodesia in the late 1970s. It uses unmodified Uzi magazines, and that along with its Uzi-like construction and styling led to one of its nicknames, the Rhuzi.</szItemDesc>
 		<szBRName>Kommando LDP - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -95834,6 +95874,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4469</uiIndex>
@@ -95935,6 +95976,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4471</uiIndex>
@@ -96034,9 +96076,9 @@ the globe.</szItemDesc>
 		<uiIndex>4473</uiIndex>
 		<szItemName>K7</szItemName>
 		<szLongItemName>Daewoo K7</szLongItemName>
-		<szItemDesc>The Daewoo Telecom K7 is a 9×19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szItemDesc>
+		<szItemDesc>The Daewoo Telecom K7 is a 9x19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szItemDesc>
 		<szBRName>Daewoo K7</szBRName>
-		<szBRDesc>The Daewoo Telecom K7 is a 9×19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szBRDesc>
+		<szBRDesc>The Daewoo Telecom K7 is a 9x19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4473</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -96083,7 +96125,7 @@ the globe.</szItemDesc>
 		<uiIndex>4474</uiIndex>
 		<szItemName>K7</szItemName>
 		<szLongItemName>Daewoo K7 - folded</szLongItemName>
-		<szItemDesc>The Daewoo Telecom K7 is a 9×19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szItemDesc>
+		<szItemDesc>The Daewoo Telecom K7 is a 9x19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szItemDesc>
 		<szBRName>Daewoo K7 - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -96132,12 +96174,13 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4475</uiIndex>
 		<szItemName>K7A2</szItemName>
 		<szLongItemName>Daewoo K7A2</szLongItemName>
-		<szItemDesc>The Daewoo Telecom K7 is a 9×19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szItemDesc>
+		<szItemDesc>The Daewoo Telecom K7 is a 9x19mm Parabellum submachine gun with an integral suppressor used by the Republic of Korea Armed Forces.</szItemDesc>
 		<szBRName>Daewoo K7A2</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -96326,6 +96369,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4483</uiIndex>
@@ -96427,6 +96471,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4485</uiIndex>
@@ -96671,6 +96716,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4493</uiIndex>
@@ -96879,6 +96925,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4503</uiIndex>
@@ -97029,6 +97076,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4506</uiIndex>
@@ -97130,6 +97178,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4508</uiIndex>
@@ -97326,6 +97375,7 @@ the globe.</szItemDesc>
 			<PercentCap>-3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4512</uiIndex>
@@ -97674,6 +97724,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>8</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4523</uiIndex>
@@ -97776,6 +97827,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4525</uiIndex>
@@ -97877,6 +97929,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4527</uiIndex>
@@ -98177,6 +98230,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4538</uiIndex>
@@ -98301,6 +98355,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4543</uiIndex>
@@ -98429,6 +98484,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4548</uiIndex>
@@ -98533,6 +98589,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4550</uiIndex>
@@ -98878,9 +98935,9 @@ the globe.</szItemDesc>
 		<uiIndex>4561</uiIndex>
 		<szItemName>CT-30</szItemName>
 		<szLongItemName>Taurus CT-30</szLongItemName>
-		<szItemDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus.  The weapon is based on the SIG-540 platform and is chambered in the.30 Carbine round.</szItemDesc>
+		<szItemDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus.  The weapon is based on the SIG-540 platform and is chambered in the .30 Carbine round.</szItemDesc>
 		<szBRName>Taurus CT-30</szBRName>
-		<szBRDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus. The weapon is based on the SIG-540 platform and is chambered in the.30 Carbine round.</szBRDesc>
+		<szBRDesc>The CT-30 is a carbine of Chilean origin manufactured by the Brazilian company Taurus. The weapon is based on the SIG-540 platform and is chambered in the .30 Carbine round.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4561</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -98975,6 +99032,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4563</uiIndex>
@@ -99078,6 +99136,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4565</uiIndex>
@@ -99497,6 +99556,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4576</uiIndex>
@@ -99598,7 +99658,7 @@ the globe.</szItemDesc>
 		<szLongItemName>MPA .45 Carbine</szLongItemName>
 		<szItemDesc>A carbine version based on the simplistic MAC-10 design. Instead of full auto, this gun has a 3 shot burst.</szItemDesc>
 		<szBRName>MPA .45 Carbine</szBRName>
-		<szBRDesc>Known for their innovative alterations to the traditional MAC-10, MasterPiece Arms has taken the simplicity of the firearm’s function and added rifle barrels and several stock options to form a rifle line that is sure to please any varmint hunter or collector.</szBRDesc>
+		<szBRDesc>Known for their innovative alterations to the traditional MAC-10, MasterPiece Arms has taken the simplicity of the firearm's function and added rifle barrels and several stock options to form a rifle line that is sure to please any varmint hunter or collector.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4578</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -99738,6 +99798,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4581</uiIndex>
@@ -99888,6 +99949,7 @@ the globe.</szItemDesc>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4584</uiIndex>
@@ -100389,6 +100451,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4603</uiIndex>
@@ -100630,6 +100693,7 @@ the globe.</szItemDesc>
 			<PercentCap>-2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4608</uiIndex>
@@ -100731,6 +100795,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4610</uiIndex>
@@ -100836,6 +100901,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4612</uiIndex>
@@ -101651,6 +101717,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4643</uiIndex>
@@ -101750,6 +101817,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4645</uiIndex>
@@ -101898,6 +101966,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4648</uiIndex>
@@ -102180,6 +102249,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4656</uiIndex>
@@ -102264,6 +102334,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4658</uiIndex>
@@ -102666,7 +102737,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Winchester 1895</szLongItemName>
 		<szItemDesc>A sturdy lever-action rifle in .30-40 Krag.</szItemDesc>
 		<szBRName>Winchester 1895</szBRName>
-		<szBRDesc>The United States ordered 10,000 in caliber .30/40 Krag for the Spanish–American War, but the war ended before they arrived at the front.</szBRDesc>
+		<szBRDesc>The United States ordered 10,000 in caliber .30-40 Krag for the Spanish American War, but the war ended before they arrived at the front.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4681</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -102703,11 +102774,11 @@ the globe.</szItemDesc>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4682</uiIndex>
-		<szItemName>Krag–Jorgensen</szItemName>
-		<szLongItemName>Krag–Jorgensen</szLongItemName>
-		<szItemDesc>Widely used in the Spanish-American War, the Krag–Jorgensen used the first adopted smokeless powder cartridge by the US Army.</szItemDesc>
-		<szBRName>Krag–Jorgensen</szBRName>
-		<szBRDesc>Widely used in the Spanish-American War, the Krag–Jorgensen used the first adopted smokeless powder cartridge by the US Army.</szBRDesc>
+		<szItemName>Krag-Jorgensen</szItemName>
+		<szLongItemName>Krag-Jorgensen</szLongItemName>
+		<szItemDesc>Widely used in the Spanish-American War, the Krag-Jorgensen used the first adopted smokeless powder cartridge by the US Army.</szItemDesc>
+		<szBRName>Krag-Jorgensen</szBRName>
+		<szBRDesc>Widely used in the Spanish-American War, the Krag-Jorgensen used the first adopted smokeless powder cartridge by the US Army.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4682</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103103,7 +103174,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Hi-Point 1095TS</szLongItemName>
 		<szItemDesc>A cheap polymere semiauto rifle in 10mm Auto.</szItemDesc>
 		<szBRName>Hi-Point 1095TS</szBRName>
-		<szBRDesc>This new carbine chambered for the potent 10mm cartridge will make a lot of buyers happy,Tough, reliable and accurate, it fills the bill for a robust, reliable and accurate firearm that delivers excellent performance.</szBRDesc>
+		<szBRDesc>This new carbine chambered for the potent 10mm cartridge will make a lot of buyers happy. It fills the bill for a robust, reliable and accurate firearm that delivers excellent performance.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4696</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103417,6 +103488,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>8</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4707</uiIndex>
@@ -103490,7 +103562,7 @@ the globe.</szItemDesc>
 		<szLongItemName>DeLisle Carbine</szLongItemName>
 		<szItemDesc>A special silenced .45 ACP bolt-action carbine.</szItemDesc>
 		<szBRName>DeLisle Carbine</szBRName>
-		<szBRDesc>This is a rare collector's item. Only very few of this special operations silenced bolt.action carbine were manufactured.</szBRDesc>
+		<szBRDesc>This is a rare collector's item. Only very few of this special operation silenced bolt action carbine were manufactured.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4711</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103878,7 +103950,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Winchester Model 1907</szLongItemName>
 		<szItemDesc>A semi-automatic rifle chambered in .357 Magnum,</szItemDesc>
 		<szBRName>Winchester Model 1907</szBRName>
-		<szBRDesc>A vintage magazine fed, semi-automatic rifle chambered in .357 Magnum, The 1907 proved it's worth in trench fights in WW I.</szBRDesc>
+		<szBRDesc>A vintage magazine fed, semi-automatic rifle chambered in .357 Magnum. The 1907 proved its worth in trench fights in WW I.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4723</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -103916,7 +103988,7 @@ the globe.</szItemDesc>
 		<uiIndex>4724</uiIndex>
 		<szItemName>Winchester 1907 FA</szItemName>
 		<szLongItemName>Winchester Model 1907 FA</szLongItemName>
-		<szItemDesc>Like the French did in WW I with a shipment of over 2000 of the M1907, this vintage trench rifle has been coonverted to full auto.</szItemDesc>
+		<szItemDesc>Like the French did in WW I with a shipment of over 2000 of the M1907, this vintage trench rifle has been converted to full auto.</szItemDesc>
 		<szBRName>Winchester Model 1907 FA</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -104571,6 +104643,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4746</uiIndex>
@@ -104756,14 +104829,15 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4750</uiIndex>
 		<szItemName>Milcam</szItemName>
 		<szLongItemName>BMS Milcam</szLongItemName>
-		<szItemDesc>The Milcam is a military standard bolt-action rifle available in 5.56×45mm.</szItemDesc>
+		<szItemDesc>The Milcam is a military standard bolt-action rifle available in 5.56x45mm.</szItemDesc>
 		<szBRName>BMS Milcam</szBRName>
-		<szBRDesc>The Milcam is a military standard bolt-action rifle available in 5.56×45mm. It is etremely robust, simple to operate and clean, making it the perfect option for situations in which a selective-rifle is neither necessary nor practical.</szBRDesc>
+		<szBRDesc>The Milcam is a military standard bolt-action rifle available in 5.56x45mm. It is extremely robust, simple to operate and clean, making it the perfect option for situations in which a selective-fire rifle is neither necessary nor practical.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4750</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -105049,9 +105123,9 @@ the globe.</szItemDesc>
 		<uiIndex>4757</uiIndex>
 		<szItemName>MR1</szItemName>
 		<szLongItemName>Benelli MR1</szLongItemName>
-		<szItemDesc>Benelli's entry into the market for tacicool black rifles.</szItemDesc>
+		<szItemDesc>Benelli's entry into the market for tacticool black rifles.</szItemDesc>
 		<szBRName>Benelli MR1</szBRName>
-		<szBRDesc>Benelli's entry into the market for tacicool black rifles.</szBRDesc>
+		<szBRDesc>Benelli's entry into the market for tacticool black rifles.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4757</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -105089,9 +105163,9 @@ the globe.</szItemDesc>
 		<uiIndex>4758</uiIndex>
 		<szItemName>Remington SPS</szItemName>
 		<szLongItemName>Remington SPS</szLongItemName>
-		<szItemDesc>A decent bolt-action hunting rifle, the Remington SPS is known for it's reliability and accuracy.</szItemDesc>
+		<szItemDesc>A decent bolt-action hunting rifle, the Remington SPS is known for its reliability and accuracy.</szItemDesc>
 		<szBRName>Remington SPS</szBRName>
-		<szBRDesc>A decent bolt-action hunting rifle, the Remington SPS is known for it's reliability and accuracy.</szBRDesc>
+		<szBRDesc>A decent bolt-action hunting rifle, the Remington SPS is known for its reliability and accuracy.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4758</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -106205,9 +106279,9 @@ the globe.</szItemDesc>
 		<uiIndex>4796</uiIndex>
 		<szItemName>CZ vz.52/57</szItemName>
 		<szLongItemName>CZ vz.52/57</szLongItemName>
-		<szItemDesc>After pressure from the Soviet Union to adopt its 7.62×39mm M43 cartridge, existing Czech rifles were rechambered to the Soviet caliber, and all further production of the rifle was chambered in this caliber and re-designated the vz. 52/57.</szItemDesc>
+		<szItemDesc>After pressure from the Soviet Union to adopt its 7.62x39mm M43 cartridge, existing Czech rifles were rechambered to the Soviet caliber, and all further production of the rifle was chambered in this caliber and re-designated the vz. 52/57.</szItemDesc>
 		<szBRName>CZ vz.52/57</szBRName>
-		<szBRDesc>After pressure from the Soviet Union to adopt its 7.62×39mm M43 cartridge, existing Czech rifles were rechambered to the Soviet caliber, and all further production of the rifle was chambered in this caliber and re-designated the vz. 52/57.</szBRDesc>
+		<szBRDesc>After pressure from the Soviet Union to adopt its 7.62x39mm M43 cartridge, existing Czech rifles were rechambered to the Soviet caliber, and all further production of the rifle was chambered in this caliber and re-designated the vz. 52/57.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4796</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -107128,6 +107202,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4824</uiIndex>
@@ -107868,6 +107943,7 @@ the globe.</szItemDesc>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4844</uiIndex>
@@ -108053,6 +108129,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>8</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4850</uiIndex>
@@ -108425,7 +108502,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Benelli R-1 Standard</szLongItemName>
 		<szItemDesc>A very accurate semi-automatic hunting rifle in .300WM.</szItemDesc>
 		<szBRName>Benelli R-1 Standard</szBRName>
-		<szBRDesc>Just imagine a .300 WM rifle that feels like you’re shooting a light .270 and you’ll understand what this hunting rifle from Benelli is all about. The Benelli R1 has a ComforTech recoil dampening stock that cuts felt recoil.</szBRDesc>
+		<szBRDesc>Just imagine a .300 WM rifle that feels like you're shooting a light .270 and you'll understand what this hunting rifle from Benelli is all about. The Benelli R1 has a ComforTech recoil dampening stock that cuts felt recoil.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4862</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -108463,7 +108540,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Haenel SLB 2000 .300 WM</szLongItemName>
 		<szItemDesc>A semi-automatic hunting rifle in .300WM.</szItemDesc>
 		<szBRName>Haenel SLB 2000 .300 WM</szBRName>
-		<szBRDesc>This semi-automatic makes no attempt to conceal its origins. It can boast high precision and reliable operation under all conditions – performance that is backed up and underlined by its appearance!</szBRDesc>
+		<szBRDesc>This semi-automatic makes no attempt to conceal its origins. It can boast high precision and reliable operation under all conditions - performance that is backed up and underlined by its appearance!</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4863</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -109513,9 +109590,9 @@ the globe.</szItemDesc>
 		<uiIndex>4905</uiIndex>
 		<szItemName>SSG 82</szItemName>
 		<szLongItemName>SSG 82</szLongItemName>
-		<szItemDesc>The Scharfschützengewehr 82 is a rifle chambered in the 5.45×39mm Soviet cartridge built in East Germany at the end of the Cold War for use by East German special police units.</szItemDesc>
+		<szItemDesc>The Scharfschützengewehr 82 is a rifle chambered in the 5.45x39mm Soviet cartridge built in East Germany at the end of the Cold War for use by East German special police units.</szItemDesc>
 		<szBRName>SSG 82</szBRName>
-		<szBRDesc>The Scharfschützengewehr 82 is a rifle chambered in the 5.45×39mm Soviet cartridge built in East Germany at the end of the Cold War for use by East German special police units. Only a very limited amount of these were ever produced.</szBRDesc>
+		<szBRDesc>The Scharfschützengewehr 82 is a rifle chambered in the 5.45x39mm Soviet cartridge built in East Germany at the end of the Cold War for use by East German special police units. Only a very limited amount of these were ever produced.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4905</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -109797,7 +109874,7 @@ the globe.</szItemDesc>
 		<szLongItemName>FR-F2</szLongItemName>
 		<szItemDesc>This ambitious sniper rifle fires 7.62mm NATO rounds very accurately due to its bolt action and thermal shielded barrel.</szItemDesc>
 		<szBRName>FR-F2</szBRName>
-		<szBRDesc>The deadliest French representative since Napoleon, albeit completely opposite in its stature.  This ambitious sniper rifle fires 7.62mm NATO rounds very accurately due to its bolt action and thermal shielded barrel.</szBRDesc>
+		<szBRDesc>The deadliest French representative since Napoleon, albeit completely opposite in its stature. This ambitious sniper rifle fires 7.62mm NATO rounds very accurately due to its bolt action and thermal shielded barrel.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>4915</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -110466,6 +110543,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentBase>-2</PercentBase>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4931</uiIndex>
@@ -110598,6 +110676,7 @@ the globe.</szItemDesc>
 			<PercentCap>-3</PercentCap>
 		</CROUCH_MODIFIERS>
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>4934</uiIndex>
@@ -112136,6 +112215,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentBase>-2</PercentBase>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5004</uiIndex>
@@ -112531,7 +112611,7 @@ the globe.</szItemDesc>
 		<szLongItemName>AI AWM</szLongItemName>
 		<szItemDesc>This rifle will give you delusions of divinity on the battlefield. If you're looking for a sniper system that redefines the term "HEADSHOT!", then look no further.</szItemDesc>
 		<szBRName>AI AWM</szBRName>
-		<szBRDesc>Designed for extreme range in Arctic environments, the AWM is the last word in any long range engagement - and we do mean any. Firing the incredibly powerful .338 Lapua, this rifle's remarkable performance is rivaled only by it's remarkable pricetag.</szBRDesc>
+		<szBRDesc>Designed for extreme range in Arctic environments, the AWM is the last word in any long-range engagement - and we do mean any. Firing the incredibly powerful .338 Lapua, this rifle's remarkable performance is rivaled only by its remarkable price tag.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5021</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -112613,6 +112693,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5023</uiIndex>
@@ -113746,10 +113827,10 @@ the globe.</szItemDesc>
 	<ITEM>
 		<uiIndex>5076</uiIndex>
 		<szItemName>M82A1 .416</szItemName>
-		<szLongItemName>Barret M82A1 .416</szLongItemName>
+		<szLongItemName>Barrett M82A1 .416</szLongItemName>
 		<szItemDesc>With enhanced accuracy and stability, not to mention a significantly higher muzzle velocity, the .416 offers incredible long-range precision.</szItemDesc>
-		<szBRName>Barret M82A1 .416</szBRName>
-		<szBRDesc>Perfection isn’t accomplished overnight. Nowhere is this more apparent than in the Model 82A1. For more than two decades, this semi-automatic series rifle has been carefully honed, studied and then refined again. The result is a feat of engineering so impossibly precise, it’s hard to believe it’s man-made.</szBRDesc>
+		<szBRName>Barrett M82A1 .416</szBRName>
+		<szBRDesc>Perfection isn't accomplished overnight. Nowhere is this more apparent than in the Model 82A1. For more than two decades, this semi-automatic series rifle has been carefully honed, studied and then refined again. The result is a feat of engineering so impossibly precise, it's hard to believe it's man-made.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5076</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -113792,7 +113873,7 @@ the globe.</szItemDesc>
 		<szLongItemName>McMillan TAC-416</szLongItemName>
 		<szItemDesc>Built on the same platform as the renowned TAC-50 rifle currently deployed by military services around the world, the TAC-416 is chambered in the .416 Barrett.</szItemDesc>
 		<szBRName>McMillan TAC-416</szBRName>
-		<szBRDesc>Built on the same platform as the renowned TAC-50 rifle currently deployed by military services around the world, the TAC-416 is chambered in the .416 Barrett. The .416 Barrett is based on a shortened 50 BMG case with a .416 caliber bullet and is intended to provide superior long-range ballistic performance.</szBRDesc>
+		<szBRDesc>Built on the same platform as the renowned TAC-50 rifle currently deployed by military services around the world, the TAC-416 is chambered in the .416 Barrett.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5077</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -113948,6 +114029,7 @@ the globe.</szItemDesc>
 		<PRONE_MODIFIERS>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5083</uiIndex>
@@ -114170,6 +114252,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>-2</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5093</uiIndex>
@@ -114509,6 +114592,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5104</uiIndex>
@@ -114599,6 +114683,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5106</uiIndex>
@@ -114786,6 +114871,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5110</uiIndex>
@@ -114929,6 +115015,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5113</uiIndex>
@@ -115026,6 +115113,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5115</uiIndex>
@@ -115121,6 +115209,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5117</uiIndex>
@@ -115214,6 +115303,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5119</uiIndex>
@@ -115313,6 +115403,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5121</uiIndex>
@@ -115410,14 +115501,15 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5123</uiIndex>
 		<szItemName>AK-12K</szItemName>
 		<szLongItemName>AK-12K</szLongItemName>
-		<szItemDesc>The final production model of the AK-12 5.45×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
+		<szItemDesc>The final production model of the AK-12 5.45x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
 		<szBRName>AK-12K</szBRName>
-		<szBRDesc>The final production model of the AK-12 5.45×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
+		<szBRDesc>The final production model of the AK-12 5.45x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5123</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -115460,9 +115552,9 @@ the globe.</szItemDesc>
 		<uiIndex>5124</uiIndex>
 		<szItemName>AK-12</szItemName>
 		<szLongItemName>AK-12</szLongItemName>
-		<szItemDesc>The final production model of the AK-12 5.45×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
+		<szItemDesc>The final production model of the AK-12 5.45x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
 		<szBRName>AK-12</szBRName>
-		<szBRDesc>The final production model of the AK-12 5.45×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
+		<szBRDesc>The final production model of the AK-12 5.45x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5124</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -115599,6 +115691,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5127</uiIndex>
@@ -115698,6 +115791,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5129</uiIndex>
@@ -115879,6 +115973,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>1</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5133</uiIndex>
@@ -115911,9 +116006,9 @@ the globe.</szItemDesc>
 		<uiIndex>5136</uiIndex>
 		<szItemName>ADS</szItemName>
 		<szLongItemName>ADS</szLongItemName>
-		<szItemDesc>The ADS is a Russian assault rifle specially made for combat divers. It is of a bullpup layout and is chambered in the 5.45×39mm round.</szItemDesc>
+		<szItemDesc>The ADS is a Russian assault rifle specially made for combat divers. It is of a bullpup layout and is chambered in the 5.45x39mm round.</szItemDesc>
 		<szBRName>ADS</szBRName>
-		<szBRDesc>The ADS is a Russian assault rifle specially made for combat divers. It is of a bullpup layout and is chambered in the 5.45×39mm round.</szBRDesc>
+		<szBRDesc>The ADS is a Russian assault rifle specially made for combat divers. It is of a bullpup layout and is chambered in the 5.45x39mm round.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5136</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -117011,6 +117106,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5163</uiIndex>
@@ -117109,6 +117205,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5165</uiIndex>
@@ -117299,6 +117396,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5169</uiIndex>
@@ -117395,6 +117493,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5171</uiIndex>
@@ -117585,6 +117684,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5175</uiIndex>
@@ -117681,6 +117781,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5177</uiIndex>
@@ -117777,6 +117878,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5179</uiIndex>
@@ -117872,6 +117974,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5181</uiIndex>
@@ -117968,6 +118071,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5183</uiIndex>
@@ -118062,6 +118166,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5185</uiIndex>
@@ -118201,6 +118306,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5188</uiIndex>
@@ -118342,6 +118448,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5191</uiIndex>
@@ -118440,6 +118547,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5193</uiIndex>
@@ -118536,6 +118644,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5195</uiIndex>
@@ -118634,6 +118743,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5197</uiIndex>
@@ -118728,6 +118838,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5199</uiIndex>
@@ -119018,6 +119129,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5205</uiIndex>
@@ -119119,6 +119231,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5207</uiIndex>
@@ -119220,6 +119333,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5209</uiIndex>
@@ -119315,6 +119429,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>7</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5211</uiIndex>
@@ -119410,6 +119525,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5213</uiIndex>
@@ -119503,6 +119619,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5215</uiIndex>
@@ -119598,6 +119715,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5217</uiIndex>
@@ -119691,6 +119809,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5219</uiIndex>
@@ -119790,6 +119909,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5221</uiIndex>
@@ -119887,6 +120007,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5223</uiIndex>
@@ -120027,6 +120148,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5226</uiIndex>
@@ -120168,6 +120290,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5229</uiIndex>
@@ -120309,6 +120432,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5232</uiIndex>
@@ -120449,6 +120573,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5235</uiIndex>
@@ -120590,6 +120715,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5238</uiIndex>
@@ -120731,6 +120857,7 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5241</uiIndex>
@@ -120948,12 +121075,13 @@ the globe.</szItemDesc>
 			<PercentCap>5</PercentCap>
 			<PercentCounterForceAccuracy>1</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5248</uiIndex>
 		<szItemName>AR-18S</szItemName>
 		<szLongItemName>Armalite AR-18S</szLongItemName>
-		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56×45mm NATO ammunition.</szItemDesc>
+		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56x45mm NATO ammunition.</szItemDesc>
 		<szBRName>Armalite AR-18S</szBRName>
 		<szBRDesc>Though popular with groups like the IRA, the Armalite AR-18 unlike the AR-15/M16 did not see substantial sales success, and was never officially adopted by any country as their standard service rifle.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -121000,7 +121128,7 @@ the globe.</szItemDesc>
 		<uiIndex>5249</uiIndex>
 		<szItemName>AR-18S</szItemName>
 		<szLongItemName>Armalite AR-18S - folded</szLongItemName>
-		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56×45mm NATO ammunition.</szItemDesc>
+		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56x45mm NATO ammunition.</szItemDesc>
 		<szBRName>Armalite AR-18S - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -121048,12 +121176,13 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>8</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5250</uiIndex>
 		<szItemName>AR-18</szItemName>
 		<szLongItemName>Armalite AR-18</szLongItemName>
-		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56×45mm NATO ammunition.</szItemDesc>
+		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56x45mm NATO ammunition.</szItemDesc>
 		<szBRName>Armalite AR-18</szBRName>
 		<szBRDesc>Though popular with groups like the IRA, the Armalite AR-18 unlike the AR-15/M16 did not see substantial sales success, and was never officially adopted by any country as their standard service rifle.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -121100,7 +121229,7 @@ the globe.</szItemDesc>
 		<uiIndex>5251</uiIndex>
 		<szItemName>AR-18</szItemName>
 		<szLongItemName>Armalite AR-18 - folded</szLongItemName>
-		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56×45mm NATO ammunition.</szItemDesc>
+		<szItemDesc>The AR-18 is a gas-operated, selective fire rifle chambered for 5.56x45mm NATO ammunition.</szItemDesc>
 		<szBRName>Armalite AR-18 - folded</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -121147,6 +121276,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5252</uiIndex>
@@ -121246,6 +121376,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5254</uiIndex>
@@ -121347,6 +121478,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5256</uiIndex>
@@ -121446,6 +121578,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5258</uiIndex>
@@ -121733,6 +121866,7 @@ the globe.</szItemDesc>
 			<PercentBase>-4</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5264</uiIndex>
@@ -121828,6 +121962,7 @@ the globe.</szItemDesc>
 			<PercentBase>-4</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5266</uiIndex>
@@ -121977,6 +122112,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5269</uiIndex>
@@ -122078,6 +122214,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5271</uiIndex>
@@ -123541,9 +123678,9 @@ the globe.</szItemDesc>
 		<uiIndex>5302</uiIndex>
 		<szItemName>BM-59E</szItemName>
 		<szLongItemName>Beretta BM-59E</szLongItemName>
-		<szItemDesc>The Beretta BM59 is an Italian-made rifle based on the M1 Garand rifle, but chambered in 7.62×51 mm NATO, and modified to use a detachable magazine.</szItemDesc>
+		<szItemDesc>The Beretta BM59 is an Italian-made rifle based on the M1 Garand rifle, but chambered in 7.62x51 mm NATO, and modified to use a detachable magazine.</szItemDesc>
 		<szBRName>Beretta BM-59E</szBRName>
-		<szBRDesc>The Beretta BM59 is an Italian-made rifle based on the M1 Garand rifle, but chambered in 7.62×51 mm NATO, and modified to use a detachable magazine.</szBRDesc>
+		<szBRDesc>The Beretta BM59 is an Italian-made rifle based on the M1 Garand rifle, but chambered in 7.62x51 mm NATO, and modified to use a detachable magazine.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5302</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -123679,6 +123816,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>10</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5305</uiIndex>
@@ -123868,6 +124006,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5309</uiIndex>
@@ -124151,6 +124290,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5315</uiIndex>
@@ -124252,6 +124392,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5317</uiIndex>
@@ -124351,6 +124492,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5319</uiIndex>
@@ -124538,6 +124680,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5323</uiIndex>
@@ -124633,6 +124776,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5325</uiIndex>
@@ -124824,6 +124968,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5329</uiIndex>
@@ -124922,6 +125067,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5331</uiIndex>
@@ -125107,6 +125253,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5335</uiIndex>
@@ -125200,6 +125347,7 @@ the globe.</szItemDesc>
 			<PercentBase>-2</PercentBase>
 			<PercentCap>4</PercentCap>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5337</uiIndex>
@@ -125881,6 +126029,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5354</uiIndex>
@@ -126067,6 +126216,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5358</uiIndex>
@@ -126210,6 +126360,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>3</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5361</uiIndex>
@@ -126348,6 +126499,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5364</uiIndex>
@@ -126441,6 +126593,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5366</uiIndex>
@@ -126536,6 +126689,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5368</uiIndex>
@@ -126629,14 +126783,15 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5370</uiIndex>
 		<szItemName>AK-15K</szItemName>
 		<szLongItemName>AK-15K</szLongItemName>
-		<szItemDesc>The final production model of the AK-15 7.62×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
+		<szItemDesc>The final production model of the AK-15 7.62x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
 		<szBRName>AK-15K</szBRName>
-		<szBRDesc>The final production model of the AK-15 7.62×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
+		<szBRDesc>The final production model of the AK-15 7.62x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5370</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -126679,9 +126834,9 @@ the globe.</szItemDesc>
 		<uiIndex>5371</uiIndex>
 		<szItemName>AK-15</szItemName>
 		<szLongItemName>AK-15</szLongItemName>
-		<szItemDesc>The final production model of the AK-15 7.62×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
+		<szItemDesc>The final production model of the AK-15 7.62x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szItemDesc>
 		<szBRName>AK-15</szBRName>
-		<szBRDesc>The final production model of the AK-15 7.62×39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
+		<szBRDesc>The final production model of the AK-15 7.62x39mm assault rifle is said to be more reliable, more accurate and better suited to the latest Russian military requirements.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5371</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -126817,6 +126972,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5374</uiIndex>
@@ -126914,6 +127070,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5376</uiIndex>
@@ -127011,6 +127168,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5378</uiIndex>
@@ -127108,6 +127266,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5380</uiIndex>
@@ -127301,6 +127460,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5384</uiIndex>
@@ -127400,6 +127560,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5386</uiIndex>
@@ -127499,6 +127660,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5388</uiIndex>
@@ -127779,6 +127941,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5394</uiIndex>
@@ -127921,6 +128084,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5397</uiIndex>
@@ -128106,6 +128270,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5401</uiIndex>
@@ -128292,6 +128457,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5405</uiIndex>
@@ -128476,6 +128642,7 @@ the globe.</szItemDesc>
 			<PercentBase>-5</PercentBase>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5409</uiIndex>
@@ -128616,6 +128783,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5412</uiIndex>
@@ -128711,6 +128879,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5414</uiIndex>
@@ -128807,6 +128976,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5416</uiIndex>
@@ -129109,6 +129279,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5423</uiIndex>
@@ -129206,6 +129377,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5425</uiIndex>
@@ -129300,6 +129472,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5427</uiIndex>
@@ -129396,6 +129569,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5429</uiIndex>
@@ -129491,6 +129665,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5431</uiIndex>
@@ -129639,6 +129814,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5434</uiIndex>
@@ -129875,6 +130051,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5440</uiIndex>
@@ -129970,6 +130147,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5442</uiIndex>
@@ -130066,6 +130244,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5444</uiIndex>
@@ -130118,7 +130297,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Barrett Rec7</szLongItemName>
 		<szItemDesc>A well designed 6.8SPC assault rifle.</szItemDesc>
 		<szBRName>Barrett Rec7</szBRName>
-		<szBRDesc>Compact, accurate and completely trustworthy, the REC7 is designed specifically for situations in which there’s no room for error. Styled in the familiar AR configuration, it’s a no-nonsense rifle you can trust with anything—including your life.</szBRDesc>
+		<szBRDesc>Compact, accurate and completely trustworthy, the REC7 is designed specifically for situations in which there's no room for error. Styled in the familiar AR configuration, it's a no-nonsense rifle you can trust with anything-including your life.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5445</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -130390,6 +130569,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5451</uiIndex>
@@ -130632,6 +130812,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5456</uiIndex>
@@ -130731,6 +130912,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5458</uiIndex>
@@ -130827,6 +131009,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5460</uiIndex>
@@ -130922,6 +131105,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5462</uiIndex>
@@ -131018,6 +131202,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5464</uiIndex>
@@ -131540,6 +131725,7 @@ the globe.</szItemDesc>
 			<PercentCap>2</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5475</uiIndex>
@@ -131636,6 +131822,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5477</uiIndex>
@@ -131731,6 +131918,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5479</uiIndex>
@@ -131827,14 +132015,15 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>4</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5481</uiIndex>
 		<szItemName>AAC Honey Badger</szItemName>
 		<szLongItemName>AAC Honey Badger</szLongItemName>
-		<szItemDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it's packs the punch of an assault rifle.</szItemDesc>
+		<szItemDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it packs the punch of an assault rifle.</szItemDesc>
 		<szBRName>AAC Honey Badger</szBRName>
-		<szBRDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it's packs the punch of an assault rifle.</szBRDesc>
+		<szBRDesc>This is the true demonstration of multifunctionality, it looks like a submachinegun, it's super silent, it packs the punch of an assault rifle.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5481</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -131928,6 +132117,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>6</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5483</uiIndex>
@@ -132023,6 +132213,7 @@ the globe.</szItemDesc>
 			<PercentBase>-3</PercentBase>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5485</uiIndex>
@@ -132400,6 +132591,7 @@ the globe.</szItemDesc>
 			<PercentCap>1</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5493</uiIndex>
@@ -132544,6 +132736,7 @@ the globe.</szItemDesc>
 			<PercentCap>4</PercentCap>
 			<PercentCounterForceAccuracy>2</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5496</uiIndex>
@@ -132598,7 +132791,7 @@ the globe.</szItemDesc>
 		<szLongItemName>H.C.A.R.</szLongItemName>
 		<szItemDesc>Overkill? This isn't a game of kicking the Ouphe.</szItemDesc>
 		<szBRName>H.C.A.R.</szBRName>
-		<szBRDesc>This modernized version of the BAR is known as the Heavy Combat Assault Rifle. BAR for the 21st Century, Along with all the complexity that the 21st century has to offer.  The Hydraulics in the stock work with your shoulder to ensure accuracy even under full auto. Extra hydraulic fluid not included.</szBRDesc>
+		<szBRDesc>This modernized version of the BAR is known as the Heavy Combat Assault Rifle. BAR for the 21st Century, along with all the complexity that the 21st century has to offer. The Hydraulics in the stock work with your shoulder to ensure accuracy even under full auto.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5497</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -132737,6 +132930,7 @@ the globe.</szItemDesc>
 			<PercentCap>3</PercentCap>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5500</uiIndex>
@@ -132940,6 +133134,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5504</uiIndex>
@@ -133396,7 +133591,7 @@ the globe.</szItemDesc>
 		<szLongItemName>FN Minimi SPW</szLongItemName>
 		<szItemDesc>The FN Minimi SPW (Special Purpose Weapon) is a lighter version of the standard Minimi, with Para type buttstock and rail adapters.</szItemDesc>
 		<szBRName>FN Minimi SPW</szBRName>
-		<szBRDesc>The Special Forces version of the Minmi is smaller, lighter and easier to use, but can still kick major ass in every situation.</szBRDesc>
+		<szBRDesc>The Special Forces version of the Minimi is smaller, lighter and easier to use, but can still kick major ass in every situation.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5517</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -133496,6 +133691,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5519</uiIndex>
@@ -133674,6 +133870,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5524</uiIndex>
@@ -133781,6 +133978,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5526</uiIndex>
@@ -133889,6 +134087,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5528</uiIndex>
@@ -134064,6 +134263,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5533</uiIndex>
@@ -134168,6 +134368,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5535</uiIndex>
@@ -134816,6 +135017,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5555</uiIndex>
@@ -135480,6 +135682,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>8</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5568</uiIndex>
@@ -135503,9 +135706,9 @@ the globe.</szItemDesc>
 		<uiIndex>5570</uiIndex>
 		<szItemName>Type 11 LMG</szItemName>
 		<szLongItemName>Type 11 LMG</szLongItemName>
-		<szItemDesc>The Type 11 light machine gun was a design by famed arms designer Kijiro Nambu, based on a modification of the French Hotchkiss machine gun. It is an air-cooled, gas-operated design, using the same 6.5×50mm Arisaka cartridges as the Type 38 infantry rifle.</szItemDesc>
+		<szItemDesc>The Type 11 light machine gun was a design by famed arms designer Kijiro Nambu, based on a modification of the French Hotchkiss machine gun. It is an air-cooled, gas-operated design, using the same 6.5x50mm Arisaka cartridges as the Type 38 infantry rifle.</szItemDesc>
 		<szBRName>Type 11 LMG</szBRName>
-		<szBRDesc>The Type 11 light machine gun was a design by famed arms designer Kijiro Nambu, based on a modification of the French Hotchkiss machine gun. It is an air-cooled, gas-operated design, using the same 6.5×50mm Arisaka cartridges as the Type 38 infantry rifle.</szBRDesc>
+		<szBRDesc>The Type 11 light machine gun was a design by famed arms designer Kijiro Nambu, based on a modification of the French Hotchkiss machine gun. It is an air-cooled, gas-operated design, using the same 6.5x50mm Arisaka cartridges as the Type 38 infantry rifle.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5570</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -136074,7 +136277,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Bren LMG</szLongItemName>
 		<szItemDesc>A solid magazine-fed LMG. The Bren has always been popular with British troops, who respected the Bren for its reliability and combat effectiveness.</szItemDesc>
 		<szBRName>Bren LMG</szBRName>
-		<szBRDesc>The classic Commonwealth WW II era LMG, the Bren even saw service in the Falklands. It's reliable, comparably light-weight and accurate. Quite a bargain at it's price.</szBRDesc>
+		<szBRDesc>The classic Commonwealth WW II era LMG, the Bren even saw service in the Falklands. It's reliable, comparably light-weight and accurate. Quite a bargain at its price.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5586</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -137266,12 +137469,13 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5613</uiIndex>
 		<szItemName>M4 Super 90</szItemName>
 		<szLongItemName>Benelli M4 Super 90</szLongItemName>
-		<szItemDesc>The M4 is a high quality, very versatile shotgun, and is very popular as a police weapon, and as a civilian weapon for self defense.</szItemDesc>
+		<szItemDesc>The M4 is a high quality, very versatile shotgun, and is very popular as a police weapon, and as a civilian weapon for self-defense.</szItemDesc>
 		<szBRName>Benelli M4 Super 90</szBRName>
 		<szBRDesc>The M4 uses an inertia recoil semi-automatic system which allows to the shooter to lock the semi-automatic action and switch to the manually operated pump-action mode and back in the matter of seconds.</szBRDesc>
 		<usItemClass>2</usItemClass>
@@ -137937,6 +138141,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5627</uiIndex>
@@ -138166,6 +138371,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5633</uiIndex>
@@ -138220,6 +138426,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5634</uiIndex>
@@ -138278,6 +138485,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5635</uiIndex>
@@ -138383,6 +138591,7 @@ the globe.</szItemDesc>
 			<PercentCap>7</PercentCap>
 			<PercentTargetTrackingSpeed>4</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5637</uiIndex>
@@ -138486,6 +138695,7 @@ the globe.</szItemDesc>
 			<PercentCap>8</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5639</uiIndex>
@@ -138792,6 +139002,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5645</uiIndex>
@@ -138895,6 +139106,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5647</uiIndex>
@@ -139049,6 +139261,7 @@ the globe.</szItemDesc>
 			<PercentCap>6</PercentCap>
 			<PercentTargetTrackingSpeed>4</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5650</uiIndex>
@@ -139462,6 +139675,7 @@ the globe.</szItemDesc>
 			<PercentCap>14</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5668</uiIndex>
@@ -139509,6 +139723,7 @@ the globe.</szItemDesc>
 			<PercentCap>12</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5669</uiIndex>
@@ -139558,6 +139773,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5670</uiIndex>
@@ -139607,6 +139823,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5671</uiIndex>
@@ -139655,6 +139872,7 @@ the globe.</szItemDesc>
 			<PercentCap>10</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5672</uiIndex>
@@ -139704,6 +139922,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5673</uiIndex>
@@ -139752,6 +139971,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5674</uiIndex>
@@ -139802,6 +140022,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5675</uiIndex>
@@ -139911,6 +140132,7 @@ the globe.</szItemDesc>
 			<PercentCap>10</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5678</uiIndex>
@@ -139964,6 +140186,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5679</uiIndex>
@@ -140022,6 +140245,7 @@ the globe.</szItemDesc>
 			<PercentHandling>3</PercentHandling>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5680</uiIndex>
@@ -140089,6 +140313,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5683</uiIndex>
@@ -140138,6 +140363,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5684</uiIndex>
@@ -140193,6 +140419,7 @@ the globe.</szItemDesc>
 			<PercentCap>8</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5685</uiIndex>
@@ -140242,6 +140469,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5686</uiIndex>
@@ -140291,6 +140519,7 @@ the globe.</szItemDesc>
 			<PercentCap>14</PercentCap>
 			<PercentTargetTrackingSpeed>4</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5687</uiIndex>
@@ -140340,6 +140569,7 @@ the globe.</szItemDesc>
 			<PercentCap>15</PercentCap>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5688</uiIndex>
@@ -140389,6 +140619,7 @@ the globe.</szItemDesc>
 			<PercentCap>16</PercentCap>
 			<PercentTargetTrackingSpeed>2</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5689</uiIndex>
@@ -140447,6 +140678,7 @@ the globe.</szItemDesc>
 			<PercentMaxCounterForce>10</PercentMaxCounterForce>
 			<PercentCounterForceAccuracy>10</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5690</uiIndex>
@@ -140497,6 +140729,7 @@ the globe.</szItemDesc>
 			<PercentCap>10</PercentCap>
 			<PercentTargetTrackingSpeed>5</PercentTargetTrackingSpeed>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5691</uiIndex>
@@ -140609,6 +140842,7 @@ the globe.</szItemDesc>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5693</uiIndex>
@@ -140720,6 +140954,7 @@ the globe.</szItemDesc>
 			<PercentTargetTrackingSpeed>3</PercentTargetTrackingSpeed>
 			<PercentCounterForceAccuracy>5</PercentCounterForceAccuracy>
 		</PRONE_MODIFIERS>
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5695</uiIndex>
@@ -141019,7 +141254,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Rossi Circuit Judge</szLongItemName>
 		<szItemDesc>A wellcrafted .410 revolver carbine.</szItemDesc>
 		<szBRName>Rossi Circuit Judge</szBRName>
-		<szBRDesc>Once in a blue moon a new firearm comes along that is so clever and so wonderful to even contemplate that we must have it, whether or not we have any particular use for it.  Rossi’s Circuit Judge is one such gun.</szBRDesc>
+		<szBRDesc>Once in a blue moon a new firearm comes along that is so clever and so wonderful to even contemplate that we must have it, whether or not we have any particular use for it.  Rossi's Circuit Judge is one such gun.</szBRDesc>
 		<usItemClass>2</usItemClass>
 		<ubClassIndex>5703</ubClassIndex>
 		<ubCursor>3</ubCursor>
@@ -144744,9 +144979,9 @@ the globe.</szItemDesc>
 		<uiIndex>5843</uiIndex>
 		<szItemName>FAL Type A Bayonet</szItemName>
 		<szLongItemName>Bayonet - FAL Type A</szLongItemName>
-		<szItemDesc>Despite it's obsolescence, the Type A bayonet remained in use for many years, seeing combat service with Argentine forces during the 1982 Falklands War.</szItemDesc>
+		<szItemDesc>Despite its obsolescence, the Type A bayonet remained in use for many years, seeing combat service with Argentine forces during the 1982 Falklands War.</szItemDesc>
 		<szBRName>Bayonet - FAL Type A</szBRName>
-		<szBRDesc>Despite it's obsolescence, the Type A bayonet remained in use for many years, seeing combat service with Argentine forces during the 1982 Falklands War.</szBRDesc>
+		<szBRDesc>Despite its obsolescence, the Type A bayonet remained in use for many years, seeing combat service with Argentine forces during the 1982 Falklands War.</szBRDesc>
 		<usItemClass>4</usItemClass>
 		<nasAttachmentClass>536870912</nasAttachmentClass>
 		<ubClassIndex>5843</ubClassIndex>
@@ -144936,9 +145171,9 @@ the globe.</szItemDesc>
 		<uiIndex>5849</uiIndex>
 		<szItemName>G3 Bayonet</szItemName>
 		<szLongItemName>Bayonet - G3</szLongItemName>
-		<szItemDesc>This G3 bayonet was H &amp; K's design, dating from 1959 when H &amp; K began producing G3 rifles.</szItemDesc>
+		<szItemDesc>This G3 bayonet was H&amp;K's design, dating from 1959 when H&amp;K began producing G3 rifles.</szItemDesc>
 		<szBRName>Bayonet - G3</szBRName>
-		<szBRDesc>This G3 bayonet was H &amp; K's design, dating from 1959 when H &amp; K began producing G3 rifles.</szBRDesc>
+		<szBRDesc>This G3 bayonet was H&amp;K's design, dating from 1959 when H&amp;K began producing G3 rifles.</szBRDesc>
 		<usItemClass>4</usItemClass>
 		<nasAttachmentClass>536870912</nasAttachmentClass>
 		<ubClassIndex>5849</ubClassIndex>
@@ -145139,9 +145374,9 @@ the globe.</szItemDesc>
 		<uiIndex>5855</uiIndex>
 		<szItemName>M9 Bayonet</szItemName>
 		<szLongItemName>Bayonet - M9</szLongItemName>
-		<szItemDesc>The M9 is a far more sophisticated bayonet design than the M7 it replaced. The M9's construction is massive in comparison to the lightweight M4–M7 series bayonets.</szItemDesc>
+		<szItemDesc>The M9 is a far more sophisticated bayonet design than the M7 it replaced. The M9's construction is massive in comparison to the lightweight M4-M7 series bayonets.</szItemDesc>
 		<szBRName>Bayonet - M9</szBRName>
-		<szBRDesc>The M9 is a far more sophisticated bayonet design than the M7 it replaced. The M9's construction is massive in comparison to the lightweight M4–M7 series bayonets.</szBRDesc>
+		<szBRDesc>The M9 is a far more sophisticated bayonet design than the M7 it replaced. The M9's construction is massive in comparison to the lightweight M4-M7 series bayonets.</szBRDesc>
 		<usItemClass>4</usItemClass>
 		<nasAttachmentClass>536870912</nasAttachmentClass>
 		<ubClassIndex>5855</ubClassIndex>
@@ -145467,9 +145702,9 @@ the globe.</szItemDesc>
 		<uiIndex>5865</uiIndex>
 		<szItemName>SIG Bayonet</szItemName>
 		<szLongItemName>Bayonet - SIG</szLongItemName>
-		<szItemDesc>This bayonet bears a resemblance to the Type C socket bayonet used on some variants of the Belgian FN–FAL assault rifle and will not only fit SIG rifles, but also a wide variety of other NATO rifles.</szItemDesc>
+		<szItemDesc>This bayonet bears a resemblance to the Type C socket bayonet used on some variants of the Belgian FN-FAL assault rifle and will not only fit SIG rifles, but also a wide variety of other NATO rifles.</szItemDesc>
 		<szBRName>Bayonet - SIG</szBRName>
-		<szBRDesc>This bayonet bears a resemblance to the Type C socket bayonet used on some variants of the Belgian FN–FAL assault rifle and will not only fit SIG rifles, but also a wide variety of other NATO rifles.</szBRDesc>
+		<szBRDesc>This bayonet bears a resemblance to the Type C socket bayonet used on some variants of the Belgian FN-FAL assault rifle and will not only fit SIG rifles, but also a wide variety of other NATO rifles.</szBRDesc>
 		<usItemClass>4</usItemClass>
 		<nasAttachmentClass>536870912</nasAttachmentClass>
 		<ubClassIndex>5865</ubClassIndex>
@@ -146204,6 +146439,7 @@ the globe.</szItemDesc>
 		<STAND_MODIFIERS />
 		<CROUCH_MODIFIERS />
 		<PRONE_MODIFIERS />
+		<NotBuyable>1</NotBuyable>
 	</ITEM>
 	<ITEM>
 		<uiIndex>5888</uiIndex>
@@ -147001,7 +147237,7 @@ the globe.</szItemDesc>
 		<uiIndex>5932</uiIndex>
 		<szItemName>Pummel Pipe</szItemName>
 		<szLongItemName>Pummel Pipe</szLongItemName>
-		<szItemDesc>The benefits of having a well-made melee weapon on hand can’t be argued against. Great for semi-close combat, powerfully crushing blows, and even a bit of stealth; the Pummel Pipe is a great tool to have at your disposal.</szItemDesc>
+		<szItemDesc>The benefits of having a well-made melee weapon on hand can't be argued against. Great for semi-close combat, powerfully crushing blows, and even a bit of stealth; the Pummel Pipe is a great tool to have at your disposal.</szItemDesc>
 		<szBRName>Pummel Pipe</szBRName>
 		<szBRDesc>Not for sale.</szBRDesc>
 		<usItemClass>128</usItemClass>
@@ -200811,7 +201047,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box .32 ACP</szLongItemName>
 		<szItemDesc>This box contains .32 ACP ball ammunition.</szItemDesc>
 		<szBRName>Box .32 ACP</szBRName>
-		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that it became James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
+		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2061</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -200837,7 +201073,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box .32 ACP AP</szLongItemName>
 		<szItemDesc>This box contains .32 ACP armour piercing ammunition.</szItemDesc>
 		<szBRName>Box .32 ACP AP</szBRName>
-		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that it became James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
+		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2064</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -200862,7 +201098,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box .32 ACP Glaser</szLongItemName>
 		<szItemDesc>This box contains .32 ACP Glaser ammunition.</szItemDesc>
 		<szBRName>Box .32 ACP Glaser</szBRName>
-		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that it became James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
+		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2063</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -200888,7 +201124,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box .32 ACP HP</szLongItemName>
 		<szItemDesc>This box contains .32 ACP hollow point ammunition.</szItemDesc>
 		<szBRName>Box .32 ACP HP</szBRName>
-		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that it became James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
+		<szBRDesc>The popularity of the .32 ACP in the mid 20th century cannot be overstated. It was so popular during the 1950s, that James Bond's Walther PPK was chambered in .32 ACP.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2062</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -203318,7 +203554,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box 12g HP</szLongItemName>
 		<szItemDesc>These hollowpoint slugs combine excellent accuracy with superior stopping power.</szItemDesc>
 		<szBRName>Box 12g HP</szBRName>
-		<szBRDesc>These hollowpoint slugs combine excellent accuracy with superior stopping power. Save 10 percent on buying this box with 25 rounds.</szBRDesc>
+		<szBRDesc>These hollow point slugs combine excellent accuracy with superior stopping power. Save 10 percent on buying this box with 25 rounds.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>631</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
@@ -203346,7 +203582,7 @@ the globe.</szItemDesc>
 		<szLongItemName>Box 12g Piranha</szLongItemName>
 		<szItemDesc>These rounds contain dozens of razor sharp steel tacks that blast out at high velocity which virtually guarantees that there will be no response from the perpetrator.</szItemDesc>
 		<szBRName>Box 12g Piranha</szBRName>
-		<szBRDesc>These rounds contain dozens of razor sharp steel tacks that blast out at high velocity which virtually guarantees that there will be no response from the perpetrator. Nasty on short  Save 10 percent on buying this box with 25 rounds.</szBRDesc>
+		<szBRDesc>These rounds contain dozens of razor-sharp steel tacks that blast out at high velocity which virtually guarantees that there will be no response from the perpetrator. Save 10 percent on buying this box with 25 rounds.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>637</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
@@ -203560,9 +203796,9 @@ the globe.</szItemDesc>
 		<uiIndex>8148</uiIndex>
 		<szItemName>Box 12.3x50 FL</szItemName>
 		<szLongItemName>Box 12.3x50 Flechette</szLongItemName>
-		<szItemDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size.. Literally.</szItemDesc>
+		<szItemDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size... Literally.</szItemDesc>
 		<szBRName>Box 12.3x50 Flechette</szBRName>
-		<szBRDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size.. Literally.</szBRDesc>
+		<szBRDesc>Open up with a shower of armour piercing metal shards and your opponents will be cut down to size... Literally.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>1497</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -203691,9 +203927,9 @@ the globe.</szItemDesc>
 		<uiIndex>8153</uiIndex>
 		<szItemName>Box 12.7x55mm</szItemName>
 		<szLongItemName>Box 12.7x55mm</szLongItemName>
-		<szItemDesc>This new Russian “.50-caliber” cartridge bears certain conceptual similarity to a family of big-bore cartridges, developed in USA for AR-15 platform, such as .499 LWR or .50 Beowulf.</szItemDesc>
+		<szItemDesc>This new Russian ".50-caliber" cartridge bears certain conceptual similarity to a family of big-bore cartridges, developed in USA for AR-15 platform, such as .499 LWR or .50 Beowulf.</szItemDesc>
 		<szBRName>Box 12.7x55mm</szBRName>
-		<szBRDesc>This new Russian “.50-caliber” cartridge bears certain conceptual similarity to a family of big-bore cartridges, developed in USA for AR-15 platform, such as .499 LWR or .50 Beowulf.</szBRDesc>
+		<szBRDesc>This new Russian ".50-caliber" cartridge bears certain conceptual similarity to a family of big-bore cartridges, developed in USA for AR-15 platform, such as .499 LWR or .50 Beowulf.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2037</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
@@ -203716,9 +203952,9 @@ the globe.</szItemDesc>
 		<uiIndex>8154</uiIndex>
 		<szItemName>Box 12.7x55mm D</szItemName>
 		<szLongItemName>Box 12.7x55mm Duplex</szLongItemName>
-		<szItemDesc>Duplex rounds in the new Russian “.50-caliber” cartridge.</szItemDesc>
+		<szItemDesc>Duplex rounds in the new Russian ".50-caliber" cartridge.</szItemDesc>
 		<szBRName>Box 12.7x55mm Duplex</szBRName>
-		<szBRDesc>Duplex rounds in the new Russian “.50-caliber” cartridge.</szBRDesc>
+		<szBRDesc>Duplex rounds in the new Russian ".50-caliber" cartridge.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2038</ubClassIndex>
 		<ubGraphicType>2</ubGraphicType>
@@ -203947,7 +204183,7 @@ the globe.</szItemDesc>
 		<szItemName>Box 5.45x39</szItemName>
 		<szLongItemName>Box 5.45x39</szLongItemName>
 		<szItemDesc>This box contains commercial 5.45x39mm ball ammunition.</szItemDesc>
-		<szBRName>Box 5.45x39 AP</szBRName>
+		<szBRName>Box 5.45x39</szBRName>
 		<szBRDesc>This box contains commercial 5.45x39mm ball ammunition.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>699</ubClassIndex>
@@ -204602,9 +204838,9 @@ the globe.</szItemDesc>
 		<uiIndex>8188</uiIndex>
 		<szItemName>Box 5.8x21 AP</szItemName>
 		<szLongItemName>Box 5.8x21 AP</szLongItemName>
-		<szItemDesc>The cartridge was designed for replacements of 7.62×25mm Tokarev–chambered small arms for the People's Liberation Army that would offer a wound as large as a standard 9×19mm Parabellum round.</szItemDesc>
+		<szItemDesc>The cartridge was designed for replacements of 7.62x25mm Tokarev-chambered small arms for the People's Liberation Army that would offer a wound as large as a standard 9x19mm Parabellum round.</szItemDesc>
 		<szBRName>Box 5.8x21 AP</szBRName>
-		<szBRDesc>This cartridge was designed for replacements of 7.62×25mm Tokarev–chambered small arms for the People's Liberation Army that would offer a wound as large as a standard 9×19mm Parabellum round.</szBRDesc>
+		<szBRDesc>This cartridge was designed for replacements of 7.62x25mm Tokarev-chambered small arms for the People's Liberation Army that would offer a wound as large as a standard 9x19mm Parabellum round.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2141</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -204655,9 +204891,9 @@ the globe.</szItemDesc>
 		<uiIndex>8190</uiIndex>
 		<szItemName>Box 5.8 AP</szItemName>
 		<szLongItemName>Box 5.8x42 AP</szLongItemName>
-		<szItemDesc>The 5.8×42mm is an example of an international tendency towards relatively small sized, light weight, high velocity military service cartridges.</szItemDesc>
+		<szItemDesc>The 5.8x42mm is an example of an international tendency towards relatively small sized, light weight, high velocity military service cartridges.</szItemDesc>
 		<szBRName>Box 5.8x42 AP</szBRName>
-		<szBRDesc>The 5.8×42mm is an example of an international tendency towards relatively small sized, light weight, high velocity military service cartridges. Save 10 percent on buying this box with 50 rounds.</szBRDesc>
+		<szBRDesc>The 5.8x42mm is an example of an international tendency towards relatively small sized, light weight, high velocity military service cartridges. Save 10 percent on buying this box with 50 rounds.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2155</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -204680,9 +204916,9 @@ the globe.</szItemDesc>
 		<uiIndex>8191</uiIndex>
 		<szItemName>Box 5.8 DBP88</szItemName>
 		<szLongItemName>Box 5.8x42 DBP88</szLongItemName>
-		<szItemDesc>The 5.8×42mm “heavy round” cartridge has the same dimensions as the standard 5.8×42mm cartridge, but utilizes a longer streamlined bullet with a heavy steel core for increased range and penetration.</szItemDesc>
+		<szItemDesc>The 5.8x42mm "heavy round" cartridge has the same dimensions as the standard 5.8x42mm cartridge, but utilizes a longer streamlined bullet with a heavy steel core for increased range and penetration.</szItemDesc>
 		<szBRName>Box 5.8x42 DBP88</szBRName>
-		<szBRDesc>The 5.8×42mm “heavy round” cartridge has the same dimensions as the standard 5.8×42mm cartridge, but utilizes a longer streamlined bullet with a heavy steel core for increased range and penetration. Save 10 percent on buying this box with 50 rounds.</szBRDesc>
+		<szBRDesc>The 5.8x42mm "heavy round" cartridge has the same dimensions as the standard 5.8x42mm cartridge, but utilizes a longer streamlined bullet with a heavy steel core for increased range and penetration. Save 10 percent on buying this box with 50 rounds.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2156</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -204736,9 +204972,9 @@ the globe.</szItemDesc>
 		<uiIndex>8193</uiIndex>
 		<szItemName>Box 6.5 Arisaka</szItemName>
 		<szLongItemName>Box 6.5 Arisaka</szLongItemName>
-		<szItemDesc>The 6.5 Arisaka round was criticized for being underpowered compared to other, more powerful  cartridges such as the .30-06, .303 British, 7.92×57mm Mauser, and 7.62×54mmR. For this reason it was later replaced by the more powerful 7.7×58mm cartridge.</szItemDesc>
+		<szItemDesc>The 6.5 Arisaka round was criticized for being underpowered compared to other, more powerful  cartridges such as the .30-06, .303 British, 7.92x57mm Mauser, and 7.62x54mmR. For this reason it was later replaced by the more powerful 7.7x58mm cartridge.</szItemDesc>
 		<szBRName>Box 6.5 Arisaka</szBRName>
-		<szBRDesc>The 6.5 Arisaka round was criticized for being underpowered compared to other, more powerful  cartridges such as the .30-06, .303 British, 7.92×57mm Mauser, and 7.62×54mmR. For this reason it was later replaced by the more powerful 7.7×58mm cartridge.</szBRDesc>
+		<szBRDesc>The 6.5 Arisaka round was criticized for being underpowered compared to other, more powerful  cartridges such as the .30-06, .303 British, 7.92x57mm Mauser, and 7.62x54mmR. For this reason it was later replaced by the more powerful 7.7x58mm cartridge.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2514</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -205978,9 +206214,9 @@ the globe.</szItemDesc>
 		<uiIndex>8240</uiIndex>
 		<szItemName>Box 7.63x25mm</szItemName>
 		<szLongItemName>Box 7.63x25mm</szLongItemName>
-		<szItemDesc>The 7.63×25mm Mauser (.30 Mauser Automatic) round was the original cartridge for the Mauser C96 service pistol. It was also used as a base to design the 7.62 Tokarev round.</szItemDesc>
+		<szItemDesc>The 7.63x25mm Mauser (.30 Mauser Automatic) round was the original cartridge for the Mauser C96 service pistol. It was also used as a base to design the 7.62 Tokarev round.</szItemDesc>
 		<szBRName>Box 7.63x25mm</szBRName>
-		<szBRDesc>The 7.63×25mm Mauser (.30 Mauser Automatic) round was the original cartridge for the Mauser C96 service pistol. It was also used as a base to design the 7.62 Tokarev round.</szBRDesc>
+		<szBRDesc>The 7.63x25mm Mauser (.30 Mauser Automatic) round was the original cartridge for the Mauser C96 service pistol. It was also used as a base to design the 7.62 Tokarev round.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>2526</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -206581,9 +206817,9 @@ the globe.</szItemDesc>
 		<uiIndex>8263</uiIndex>
 		<szItemName>Box 9x19mm 7N21</szItemName>
 		<szLongItemName>Box 9x19mm 7N21</szLongItemName>
-		<szItemDesc>The Russian military has developed specialized 9×19mm cartridges that use relatively light bullets at high muzzle velocities for both pistols and submachine guns to defeat body armour. These 7N21 bullet feature a hardened steel penetrator core, enclosed by a bimetal jacket.</szItemDesc>
+		<szItemDesc>The Russian military has developed specialized 9x19mm cartridges that use relatively light bullets at high muzzle velocities for both pistols and submachine guns to defeat body armour. These 7N21 bullet feature a hardened steel penetrator core, enclosed by a bimetal jacket.</szItemDesc>
 		<szBRName>Box 9x19mm 7N21</szBRName>
-		<szBRDesc>The Russian military has developed specialized 9×19mm cartridges that use relatively light bullets at high muzzle velocities for both pistols and submachine guns to defeat body armour. These 7N21 bullet feature a hardened steel penetrator core, enclosed by a bimetal jacket.</szBRDesc>
+		<szBRDesc>The Russian military has developed specialized 9x19mm cartridges that use relatively light bullets at high muzzle velocities for both pistols and submachine guns to defeat body armour. These 7N21 bullet feature a hardened steel penetrator core, enclosed by a bimetal jacket.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>287</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -207443,9 +207679,9 @@ the globe.</szItemDesc>
 		<uiIndex>8295</uiIndex>
 		<szItemName>Box 40mm Buckshot</szItemName>
 		<szLongItemName>Box 40mm Buckshot</szLongItemName>
-		<szItemDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devestating in close quarters.</szItemDesc>
+		<szItemDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devastating in close quarters.</szItemDesc>
 		<szBRName>Box 40mm Buckshot</szBRName>
-		<szBRDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devestating in close quarters.</szBRDesc>
+		<szBRDesc>The M576 40mm Grenade is a direct fire grenade used by the M79 Grenade Launcher. It is very devastating in close quarters.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>1952</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>
@@ -207468,9 +207704,9 @@ the globe.</szItemDesc>
 		<uiIndex>8296</uiIndex>
 		<szItemName>Box 40mm Flechette</szItemName>
 		<szLongItemName>Box 40mm Flechette</szLongItemName>
-		<szItemDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devestating 10 grain steel flechette darts.</szItemDesc>
+		<szItemDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devastating 10 grain steel flechette darts.</szItemDesc>
 		<szBRName>Box 40mm Flechette</szBRName>
-		<szBRDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devestating 10 grain steel flechette darts.</szBRDesc>
+		<szBRDesc>These direct fire 40mm grenades for the M79 grenade launcher fire 45 devastating 10 grain steel flechette darts.</szBRDesc>
 		<usItemClass>1024</usItemClass>
 		<ubClassIndex>1953</ubClassIndex>
 		<ubGraphicType>1</ubGraphicType>

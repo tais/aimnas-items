@@ -6009,7 +6009,7 @@
 		<szWeaponName>Mauser C96 7.62</szWeaponName>
 		<ubWeaponClass>1</ubWeaponClass>
 		<ubWeaponType>1</ubWeaponType>
-		<ubCalibre>85</ubCalibre>
+		<ubCalibre>20</ubCalibre>
 		<ubReadyTime>1</ubReadyTime>
 		<ubShotsPer4Turns>18.8</ubShotsPer4Turns>
 		<ubBulletSpeed>21</ubBulletSpeed>
@@ -6044,7 +6044,7 @@
 		<szWeaponName>M1921 Bolo 7.62</szWeaponName>
 		<ubWeaponClass>1</ubWeaponClass>
 		<ubWeaponType>1</ubWeaponType>
-		<ubCalibre>85</ubCalibre>
+		<ubCalibre>20</ubCalibre>
 		<ubReadyTime>1</ubReadyTime>
 		<ubShotsPer4Turns>18.8</ubShotsPer4Turns>
 		<ubBulletSpeed>21</ubBulletSpeed>
@@ -17318,7 +17318,7 @@
 	</WEAPON>
 	<WEAPON>
 		<uiIndex>4682</uiIndex>
-		<szWeaponName>Krag–Jorgensen</szWeaponName>
+		<szWeaponName>Krag-Jorgensen</szWeaponName>
 		<ubWeaponClass>3</ubWeaponClass>
 		<ubWeaponType>4</ubWeaponType>
 		<ubCalibre>75</ubCalibre>
